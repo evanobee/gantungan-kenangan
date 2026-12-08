@@ -103,7 +103,7 @@ export const PRODUCTS: Product[] = [
     unitPrice: 15000,
     unitLabel: '/gantungan',
     unitWord: 'gantungan',
-    type: 'gantungan-kunci-2',
+    type: 'custom-keychain',
   },
   {
     id: 'Manik-Manik-2',
